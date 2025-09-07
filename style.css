@@ -1,0 +1,105 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fefae0;
+  text-align: center;
+  font-family: "Varela Round", sans-serif;
+}
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  width: 400px;
+  height: 400px;
+}
+#title{
+  font-size: 4rem;
+  color: #d4a373;
+}
+.cell {
+  cursor: pointer;
+  font-size: 60px;
+  background-color: #fcfcfc;
+  color: gray;
+}
+.cell:hover{
+  background-color: #ccd5ae;
+}
+
+.cell[data-row="0"],
+.cell[data-row="1"] {
+  border-bottom: 5px solid #ccd5ae;
+}
+.cell[data-col="0"],
+.cell[data-col="1"] {
+  border-right: 5px solid #ccd5ae;
+}
+
+.cell[data] #title {
+  font-size: 5rem;
+  color: #d4a373;
+}
+
+input::placeholder {
+  color: rgba(128, 128, 128, 0.596);
+  font-size: 1.5rem;
+}
+input {
+  height: 2rem;
+  background: #f8f5de;
+  font-size: 1.5rem;
+  border-bottom: 1px solid;
+  padding-left: 10px;
+  border: 1px solid #ccd5ae;
+  color: gray;
+}
+input:focus-visible {
+  outline: 1px solid gray;
+}
+button {
+  font-size: 2rem;
+  padding: 1rem 2.5rem;
+  cursor: pointer;
+  border: none;
+  font-family: "Varela Round", sans-serif;
+}
+#start-btn,
+#restart-btn {
+  margin-top: 100px;
+  background-color: #d4a373;
+  color: #fcfcfc;
+  border-radius: 10px;
+}
+
+#start label {
+  color: #a4b277;
+  font-weight: 600;
+  font-size: 2rem;
+}
+.player {
+  margin-top: 1rem;
+}
+
+.hidden {
+  display: none;
+}
+.status{
+  color: #d4a373;
+  margin-bottom: 80px;
+  margin-top: 50px;
+  font-size: 2rem;
+}
+.board{
+  box-shadow: 2px 2px 10px rgba(128, 128, 128, 0.385);
+}
+#back-btn{
+border-radius: 10px;
+background-color: #e1e3d4;
+color: gray;
+margin-right: 20px;
+}
+
+button:not(.cell):hover{
+    filter: brightness(105%);
+}
